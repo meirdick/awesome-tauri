@@ -74,6 +74,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [window-vibrancy](https://github.com/tauri-apps/window-vibrancy) ![officially maintained] - Make your windows vibrant (v1 only - added to Tauri in v2).
 - [window-shadows](https://github.com/tauri-apps/window-shadows) ![officially maintained] - Add native shadows to your windows in Tauri (v1 only - added to Tauri in v2).
 - [connectrpc-tauri](https://github.com/mathematic-inc/connectrpc-tauri) ![v2] - Connect RPC transport over the IPC, supporting unary, server streaming, client streaming and bidi methods without an HTTP server.
+- [lairport-microphone](https://github.com/lairport/lairport/tree/main/plugins/microphone) ![v2] - Record audio as `.m4a` on Android and iOS with pause, resume, a live level meter, and phone call interruptions handled.
 - [sentry-tauri](https://github.com/timfish/sentry-tauri) ![v2] - Capture JavaScript errors, Rust panics and native crash minidumps to Sentry.
 - [tauri-awesome-rpc](https://github.com/ahkohd/tauri-awesome-rpc) ![v2] - Custom invoke system that leverages WebSocket.
 - [tauri-nspanel](https://github.com/ahkohd/tauri-nspanel) ![v2] - Convert a window to panel.
